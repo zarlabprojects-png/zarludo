@@ -1,0 +1,40 @@
+{
+ "name": "ROMJAN LUDO KING",
+ "short_name": "ROMJAN LUDO",
+ "description": "ক্লাসিক লুডু ও সাপ-লুডু, 3D বোর্ডে",
+ "lang": "bn",
+ "start_url": ".",
+ "scope": ".",
+ "display": "standalone",
+ "orientation": "portrait",
+ "background_color": "#000000",
+ "theme_color": "#000000",
+ "categories": [
+  "games"
+ ],
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any maskable"
+  },
+  {
+   "src": "icon.svg",
+   "sizes": "any",
+   "type": "image/svg+xml"
+  }
+ ],
+ "id": "./",
+ "prefer_related_applications": false,
+ "display_override": [
+  "fullscreen",
+  "standalone"
+ ]
+}
